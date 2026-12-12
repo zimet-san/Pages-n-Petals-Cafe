@@ -38,7 +38,7 @@ a:focus-visible,summary:focus-visible,.btn:focus-visible{outline:3px solid var(-
 .lead{font-size:1.15rem;color:var(--muted)}
 .page-head{background:linear-gradient(135deg,#fdeff2 0%,var(--sand) 100%);padding-block:2rem;border-bottom:1px solid var(--line)}
 .page-head h1{margin-top:0}
-.band{background:#f77d97f9}
+.band{background:#eacd6eee}
 
 .btn{display:inline-block;background:var(--rose);color:var(--white);padding:.7rem 1.4rem;border-radius:999px;font-weight:700;text-decoration:none;margin:.2rem .3rem .2rem 0}
 .btn:hover{background:#f67b99ea;color:var(--white)}
