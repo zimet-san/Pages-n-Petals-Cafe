@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&display=swap');
 :root{
-  --cream:#b2f4d1fa; --sand:#f1e7d6; --ink:#2b2a28; --muted:#5a554d;
+  --cream:#f1e7d6; --sand:#f436a9e3; --ink:#2b2a28; --muted:#5a554d;
   --green:#3f6b57; --green-dark:#084428ee; --rose:#d1345ce5; --line:#e0d3bd; --white:#ffffff;
   --radius:14px; --shadow:0 4px 14px rgba(60,40,20,.10);
 }
